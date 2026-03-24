@@ -30,6 +30,7 @@ This project follows a **layered architecture**:
 
 ## 📂 Project Structure
 
+```
 app/
 ├── Main.java
 ├── domain/
@@ -47,6 +48,8 @@ app/
 │   └── TransactionRepository.java
 ├── exceptions/
 ├── util/
+```
+
 
 ---
 
