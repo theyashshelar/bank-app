@@ -80,6 +80,12 @@ app/
 
 ---
 
+## 📸 Application Preview
+
+![Console Output](assets/console.png)
+
+---
+
 ## ⚠️ Limitations
 
 * Data is stored in-memory (not persistent)
